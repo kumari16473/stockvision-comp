@@ -1,0 +1,38 @@
+export const stock = [
+  {
+    symbol: "NVDA",
+    company: "NVIDIA CORP",
+    price: "$875.28",
+    marketCap: "$2.18T",
+    peRatio: "78.4x",
+    avgVol: "48.2M",
+    dividend: "0.02%",
+  },
+  {
+    symbol: "AMD",
+    company: "ADVANCED MICRO",
+    price: "$193.40",
+    marketCap: "$312B",
+    peRatio: "342.1x",
+    avgVol: "62.5M",
+    dividend: "N/A",
+  },
+  {
+    symbol: "INTC",
+    company: "INTEL CORP",
+    price: "$44.12",
+    marketCap: "$188B",
+    peRatio: "32.4x",
+    avgVol: "44.8M",
+    dividend: "1.13%",
+  },
+  {
+    symbol: "ARM",
+    company: "ARM HOLDINGS",
+    price: "$135.80",
+    marketCap: "$143B",
+    peRatio: "102.5x",
+    avgVol: "12.1M",
+    dividend: "N/A",
+  },
+];
